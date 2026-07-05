@@ -1,0 +1,44 @@
+# ─── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ─── Gradle ───────────────────────────────────────────────────────────────────
+.gradle/
+**/build/
+local.properties
+
+# ─── Android Studio / IntelliJ IDEA ───────────────────────────────────────────
+*.iml
+.idea/workspace.xml
+.idea/caches/
+.idea/libraries/
+.idea/artifacts/
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/studiobot.xml
+.idea/AndroidProjectSystem.xml
+
+# ─── Kotlin ───────────────────────────────────────────────────────────────────
+.kotlin/
+
+# ─── Android ──────────────────────────────────────────────────────────────────
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# ─── iOS / Xcode ──────────────────────────────────────────────────────────────
+xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+
+# ─── Claude Code ─────────────────────────────────────────────────────────────
+.claude/

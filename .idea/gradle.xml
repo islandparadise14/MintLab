@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/build-logic" name="build-logic">
+                <projects>
+                  <project path="$PROJECT_DIR$/build-logic" />
+                  <project path="$PROJECT_DIR$/build-logic/convention" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/base" />
+            <option value="$PROJECT_DIR$/base/client" />
+            <option value="$PROJECT_DIR$/base/client/database" />
+            <option value="$PROJECT_DIR$/base/client/database/android" />
+            <option value="$PROJECT_DIR$/base/client/database/kmp" />
+            <option value="$PROJECT_DIR$/base/client/network" />
+            <option value="$PROJECT_DIR$/base/client/network/android" />
+            <option value="$PROJECT_DIR$/base/client/network/kmp" />
+            <option value="$PROJECT_DIR$/base/client/ui" />
+            <option value="$PROJECT_DIR$/base/client/ui/android" />
+            <option value="$PROJECT_DIR$/base/client/ui/kmp" />
+            <option value="$PROJECT_DIR$/build-logic" />
+            <option value="$PROJECT_DIR$/build-logic/convention" />
+            <option value="$PROJECT_DIR$/core-design-system" />
+            <option value="$PROJECT_DIR$/core-design-system/android" />
+            <option value="$PROJECT_DIR$/core-design-system/kmp" />
+            <option value="$PROJECT_DIR$/core-permission" />
+            <option value="$PROJECT_DIR$/core-permission/android" />
+            <option value="$PROJECT_DIR$/core-player" />
+            <option value="$PROJECT_DIR$/core-player/android" />
+            <option value="$PROJECT_DIR$/foundation" />
+            <option value="$PROJECT_DIR$/foundation/resource" />
+            <option value="$PROJECT_DIR$/foundation/util" />
+            <option value="$PROJECT_DIR$/product-mint-talk" />
+            <option value="$PROJECT_DIR$/product-mint-talk/api-model" />
+            <option value="$PROJECT_DIR$/product-mint-talk/api-model/auth" />
+            <option value="$PROJECT_DIR$/product-mint-talk/api-model/chat" />
+            <option value="$PROJECT_DIR$/product-mint-talk/api-model/user" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/app-home-demo-android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/app-mint-talk-android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/app-mint-talk-desktop" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/app-mint-talk-ios" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/app-mint-talk-web" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/build-config" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/build-config/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/build-config/impl-android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/build-config/impl-kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-auth" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-auth/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-auth/impl-android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-auth/impl-kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-chat" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-chat/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-chat/impl-android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-chat/impl-kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-user" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-user/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-user/impl-android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/data-user/impl-kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/feature-chat-detail" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/feature-chat-detail/android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/feature-chat-detail/kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/feature-home" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/feature-home/android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/feature-home/kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/initializer" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/initializer/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/navigation" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/navigation/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/navigation/impl-android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/navigation/impl-kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/resource" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/resource/android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/resource/kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/ui" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/ui/android" />
+            <option value="$PROJECT_DIR$/product-mint-talk/client/ui/kmp" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/app-mint-talk" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/auth-controller" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/auth-infrastructure" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/auth-infrastructure/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/auth-infrastructure/impl" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/auth-service" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/auth-service/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/auth-service/impl" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/chat-controller" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/chat-infrastructure" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/chat-infrastructure/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/chat-infrastructure/impl" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/chat-service" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/chat-service/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/chat-service/impl" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/user-controller" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/user-infrastructure" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/user-infrastructure/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/user-infrastructure/impl" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/user-service" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/user-service/api" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/user-service/impl" />
+            <option value="$PROJECT_DIR$/product-storybook" />
+            <option value="$PROJECT_DIR$/product-storybook/app-storybook-android" />
+            <option value="$PROJECT_DIR$/product-storybook/app-storybook-desktop" />
+            <option value="$PROJECT_DIR$/product-storybook/app-storybook-ios" />
+            <option value="$PROJECT_DIR$/product-storybook/app-storybook-web" />
+            <option value="$PROJECT_DIR$/product-storybook/feature-home" />
+            <option value="$PROJECT_DIR$/product-storybook/feature-home/android" />
+            <option value="$PROJECT_DIR$/product-storybook/feature-home/kmp" />
+            <option value="$PROJECT_DIR$/product-storybook/ui" />
+            <option value="$PROJECT_DIR$/product-storybook/ui/android" />
+            <option value="$PROJECT_DIR$/product-storybook/ui/kmp" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
