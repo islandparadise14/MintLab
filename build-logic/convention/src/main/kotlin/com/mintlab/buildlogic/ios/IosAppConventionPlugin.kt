@@ -26,13 +26,15 @@ class IosAppConventionPlugin : Plugin<Project> {
                 getByName("iosArm64Test").dependsOn(iosTest)
                 getByName("iosSimulatorArm64Test").dependsOn(iosTest)
                 getByName("iosMain").dependencies {
-                    implementation(libs.findLibrary("kotlin-inject-runtime").get())
+                    implementation(project(":core-inject:runtime"))
                 }
             }
         }
         dependencies {
             add("kspIosArm64", libs.findLibrary("kotlin-inject-compiler").get())
+            add("kspIosArm64", project(":core-inject:compiler"))
             add("kspIosSimulatorArm64", libs.findLibrary("kotlin-inject-compiler").get())
+            add("kspIosSimulatorArm64", project(":core-inject:compiler"))
         }
     }
 }

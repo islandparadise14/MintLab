@@ -14,13 +14,13 @@ class DataConventionPlugin : Plugin<Project> {
         configure<KotlinMultiplatformExtension> {
             jvmToolchain(jdk)
             sourceSets.commonMain.dependencies {
-                implementation(libs.findLibrary("kotlin-inject-runtime").get())
+                implementation(project(":core-inject:runtime"))
                 implementation(project(":base:client:network"))
                 implementation(project(":foundation:util"))
             }
         }
         dependencies {
-            add("kspCommonMainMetadata", libs.findLibrary("kotlin-inject-compiler").get())
+            add("kspCommonMainMetadata", project(":core-inject:compiler"))
         }
     }
 }

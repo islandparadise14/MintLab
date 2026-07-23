@@ -1,6 +1,7 @@
 package com.mintlab.buildlogic.android
 
 import com.android.build.api.dsl.KotlinMultiplatformAndroidLibraryExtension
+import com.google.devtools.ksp.gradle.KspExtension
 import com.mintlab.buildlogic.compileSdk
 import com.mintlab.buildlogic.libs
 import com.mintlab.buildlogic.minSdk
@@ -14,15 +15,18 @@ class DataAndroidConventionPlugin : Plugin<Project> {
     override fun apply(target: Project) = with(target) {
         val cSdk = compileSdk; val mSdk = minSdk
         pluginManager.apply("com.android.kotlin.multiplatform.library")
+
+        val resourcesDir = layout.buildDirectory.dir("generated/core-inject-resources")
+        configure<KspExtension> {
+            arg("core.inject.resources.dir", resourcesDir.get().asFile.absolutePath)
+        }
         configure<KotlinMultiplatformExtension> {
             extensions.configure<KotlinMultiplatformAndroidLibraryExtension> {
                 compileSdk = cSdk
                 minSdk = mSdk
                 withHostTestBuilder {}.configure {}
             }
-        }
-        dependencies {
-            add("kspAndroid", libs.findLibrary("kotlin-inject-compiler").get())
+            sourceSets.getByName("androidMain").resources.srcDir(resourcesDir)
         }
     }
 }

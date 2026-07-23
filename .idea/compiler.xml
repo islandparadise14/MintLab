@@ -2,6 +2,19 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <bytecodeTargetLevel target="17">
+      <module name="MintLab.base.client.database.android" target="21" />
+      <module name="MintLab.base.client.database.kmp" target="21" />
+      <module name="MintLab.base.client.database.kmp.jvmMain" target="21" />
+      <module name="MintLab.base.client.database.kmp.jvmTest" target="21" />
+      <module name="MintLab.base.client.network.android" target="21" />
+      <module name="MintLab.base.client.network.kmp" target="21" />
+      <module name="MintLab.base.client.network.kmp.jvmMain" target="21" />
+      <module name="MintLab.base.client.network.kmp.jvmTest" target="21" />
+      <module name="MintLab.base.client.ui.android" target="21" />
+      <module name="MintLab.base.client.ui.kmp" target="21" />
+      <module name="MintLab.base.client.ui.kmp.jvmDev" target="21" />
+      <module name="MintLab.base.client.ui.kmp.jvmMain" target="21" />
+      <module name="MintLab.base.client.ui.kmp.jvmTest" target="21" />
       <module name="MintLab.core-build-config.api" target="21" />
       <module name="MintLab.core-build-config.api.jvmMain" target="21" />
       <module name="MintLab.core-build-config.api.jvmTest" target="21" />
@@ -13,6 +26,11 @@
       <module name="MintLab.core-database.kmp" target="21" />
       <module name="MintLab.core-database.kmp.jvmMain" target="21" />
       <module name="MintLab.core-database.kmp.jvmTest" target="21" />
+      <module name="MintLab.core-design-system.android" target="21" />
+      <module name="MintLab.core-design-system.kmp" target="21" />
+      <module name="MintLab.core-design-system.kmp.jvmDev" target="21" />
+      <module name="MintLab.core-design-system.kmp.jvmMain" target="21" />
+      <module name="MintLab.core-design-system.kmp.jvmTest" target="21" />
       <module name="MintLab.core-designsystem.api" target="21" />
       <module name="MintLab.core-designsystem.api.jvmDev" target="21" />
       <module name="MintLab.core-designsystem.api.jvmMain" target="21" />
@@ -27,6 +45,9 @@
       <module name="MintLab.core-feature.kmp.jvmDev" target="21" />
       <module name="MintLab.core-feature.kmp.jvmMain" target="21" />
       <module name="MintLab.core-feature.kmp.jvmTest" target="21" />
+      <module name="MintLab.core-inject.jvmDev" target="21" />
+      <module name="MintLab.core-inject.jvmMain" target="21" />
+      <module name="MintLab.core-inject.jvmTest" target="21" />
       <module name="MintLab.core-logger.api" target="21" />
       <module name="MintLab.core-logger.api.jvmMain" target="21" />
       <module name="MintLab.core-logger.api.jvmTest" target="21" />
@@ -38,6 +59,8 @@
       <module name="MintLab.core-network.kmp" target="21" />
       <module name="MintLab.core-network.kmp.jvmMain" target="21" />
       <module name="MintLab.core-network.kmp.jvmTest" target="21" />
+      <module name="MintLab.core-permission.android" target="21" />
+      <module name="MintLab.core-player.android" target="21" />
       <module name="MintLab.core.build-config.api" target="21" />
       <module name="MintLab.core.build-config.api.jvmMain" target="21" />
       <module name="MintLab.core.build-config.api.jvmTest" target="21" />
@@ -249,6 +272,68 @@
       <module name="MintLab.product-mint-talk.client-feature.navigation.impl-kmp.jvmTest" target="21" />
       <module name="MintLab.product-mint-talk.client-ios" target="21" />
       <module name="MintLab.product-mint-talk.client-web" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-mint-talk-web" target="21" />
+      <module name="MintLab.product-mint-talk.client.build-config.impl-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.build-config.impl-kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.build-config.impl-kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.build-config.impl-kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-auth.impl-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-auth.impl-kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-auth.impl-kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-auth.impl-kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-auth.impl.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-auth.impl.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-chat.impl-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-chat.impl-kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-chat.impl-kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-chat.impl-kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-chat.impl.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-chat.impl.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-user.impl-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-user.impl-kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-user.impl-kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-user.impl-kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-user.impl.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.data-user.impl.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.android" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.impl-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.impl-kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.impl-kmp.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.impl-kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.impl-kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.kmp.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-chat-detail.kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.android" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.impl-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.impl-kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.impl-kmp.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.impl-kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.impl-kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.kmp.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.feature-home.kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.navigation.impl-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.navigation.impl-kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.navigation.impl-kmp.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.navigation.impl-kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.navigation.impl-kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.resource.android" target="21" />
+      <module name="MintLab.product-mint-talk.client.resource.kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.resource.kmp.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.resource.kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.resource.kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.ui.android" target="21" />
+      <module name="MintLab.product-mint-talk.client.ui.kmp" target="21" />
+      <module name="MintLab.product-mint-talk.client.ui.kmp.jvmDev" target="21" />
+      <module name="MintLab.product-mint-talk.client.ui.kmp.jvmMain" target="21" />
+      <module name="MintLab.product-mint-talk.client.ui.kmp.jvmTest" target="21" />
       <module name="MintLab.product-mint-talk.server.application" target="21" />
       <module name="MintLab.product-mint-talk.server.application.main" target="21" />
       <module name="MintLab.product-mint-talk.server.application.test" target="21" />
@@ -286,6 +371,23 @@
       <module name="MintLab.product-storybook.client-feature.home.kmp.jvmTest" target="21" />
       <module name="MintLab.product-storybook.client-ios" target="21" />
       <module name="MintLab.product-storybook.client-web" target="21" />
+      <module name="MintLab.product-storybook.feature-home.android" target="21" />
+      <module name="MintLab.product-storybook.feature-home.impl-android" target="21" />
+      <module name="MintLab.product-storybook.feature-home.impl-desktop" target="21" />
+      <module name="MintLab.product-storybook.feature-home.impl-desktop.jvmDev" target="21" />
+      <module name="MintLab.product-storybook.feature-home.impl-desktop.jvmMain" target="21" />
+      <module name="MintLab.product-storybook.feature-home.impl-desktop.jvmTest" target="21" />
+      <module name="MintLab.product-storybook.feature-home.impl-ios" target="21" />
+      <module name="MintLab.product-storybook.feature-home.impl-web" target="21" />
+      <module name="MintLab.product-storybook.feature-home.kmp" target="21" />
+      <module name="MintLab.product-storybook.feature-home.kmp.jvmDev" target="21" />
+      <module name="MintLab.product-storybook.feature-home.kmp.jvmMain" target="21" />
+      <module name="MintLab.product-storybook.feature-home.kmp.jvmTest" target="21" />
+      <module name="MintLab.product-storybook.ui.android" target="21" />
+      <module name="MintLab.product-storybook.ui.kmp" target="21" />
+      <module name="MintLab.product-storybook.ui.kmp.jvmDev" target="21" />
+      <module name="MintLab.product-storybook.ui.kmp.jvmMain" target="21" />
+      <module name="MintLab.product-storybook.ui.kmp.jvmTest" target="21" />
       <module name="MintLab.Storybook.android" target="21" />
       <module name="MintLab.Storybook.feature.home" target="21" />
       <module name="MintLab.Storybook.iOS.app" target="21" />

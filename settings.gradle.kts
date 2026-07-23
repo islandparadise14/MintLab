@@ -1,5 +1,6 @@
 pluginManagement {
     includeBuild("build-logic")
+    includeBuild("core-inject/gradle-plugin")
     repositories {
         google {
             content {
@@ -39,7 +40,9 @@ include(":base:client:ui")
 include(":core-design-system")
 include(":core-permission")
 include(":core-player")
-include(":core-inject")
+include(":core-inject:annotations")
+include(":core-inject:runtime")
+include(":core-inject:compiler")
 
 // ─── MintTalk — api-model ─────────────────────────────────────────────────────
 include(":product-mint-talk:api-model:auth")
