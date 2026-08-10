@@ -3,24 +3,19 @@ package com.mintlab.buildlogic
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.configure
-import org.gradle.kotlin.dsl.dependencies
 import org.jetbrains.kotlin.gradle.dsl.KotlinMultiplatformExtension
 
 class DataConventionPlugin : Plugin<Project> {
     override fun apply(target: Project) = with(target) {
         val jdk = jdkVersion
         pluginManager.apply("org.jetbrains.kotlin.multiplatform")
-        pluginManager.apply("com.google.devtools.ksp")
+        pluginManager.apply("mintlab.inject")
         configure<KotlinMultiplatformExtension> {
             jvmToolchain(jdk)
             sourceSets.commonMain.dependencies {
-                implementation(project(":core-inject:runtime"))
                 implementation(project(":base:client:network"))
                 implementation(project(":foundation:util"))
             }
-        }
-        dependencies {
-            add("kspCommonMainMetadata", project(":core-inject:compiler"))
         }
     }
 }

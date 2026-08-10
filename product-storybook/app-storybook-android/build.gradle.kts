@@ -13,5 +13,7 @@ android {
 
 dependencies {
     implementation(project(":product-storybook:ui"))
+    implementation(project(":product-storybook:navigation:impl"))
     implementation(project(":product-storybook:feature-home:impl"))
+    implementation(project(":product-storybook:feature-detail:impl"))
 }

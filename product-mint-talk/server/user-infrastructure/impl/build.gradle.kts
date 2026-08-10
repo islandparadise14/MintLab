@@ -3,6 +3,6 @@ plugins {
 }
 
 dependencies {
-    implementation(project(":product-mint-talk:server:user-infrastructure:api"))
-    implementation(project(":product-mint-talk:api-model:user"))
+    api(project(":product-mint-talk:server:user-infrastructure:api"))
+    api(project(":product-mint-talk:api-model:user"))
 }

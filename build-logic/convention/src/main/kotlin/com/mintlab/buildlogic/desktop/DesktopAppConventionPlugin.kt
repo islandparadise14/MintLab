@@ -12,6 +12,7 @@ class DesktopAppConventionPlugin : Plugin<Project> {
         pluginManager.apply("org.jetbrains.kotlin.multiplatform")
         pluginManager.apply("org.jetbrains.compose")
         pluginManager.apply("org.jetbrains.kotlin.plugin.compose")
+        pluginManager.apply("mintlab.inject.app")
         configure<KotlinMultiplatformExtension> {
             jvmToolchain(jdk)
             jvm()

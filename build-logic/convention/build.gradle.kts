@@ -17,6 +17,7 @@ dependencies {
     compileOnly(libs.build.kotlin.compose.gradlePlugin)
     compileOnly(libs.build.compose.multiplatform.gradlePlugin)
     compileOnly(libs.build.ksp.gradlePlugin)
+    implementation(libs.inject.gradle.plugin)
 }
 
 gradlePlugin {

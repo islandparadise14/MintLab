@@ -11,6 +11,7 @@ kotlin {
     sourceSets {
         commonMain.dependencies {
             implementation(project(":product-storybook:feature-home:api"))
+            api(project(":product-storybook:navigation:api"))
             implementation(project(":product-storybook:ui"))
         }
     }

@@ -1,8 +1,6 @@
 package com.mintlab.buildlogic.android
 
 import com.android.build.api.dsl.ApplicationExtension
-import com.android.build.api.variant.ApplicationAndroidComponentsExtension
-import com.mintlab.buildlogic.GenerateAppComponentTask
 import com.mintlab.buildlogic.compileSdk
 import com.mintlab.buildlogic.configureKotlinJvmTarget
 import com.mintlab.buildlogic.javaVersion
@@ -13,14 +11,13 @@ import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.configure
 import org.gradle.kotlin.dsl.dependencies
-import org.gradle.kotlin.dsl.register
 
 class AndroidAppConventionPlugin : Plugin<Project> {
     override fun apply(target: Project) = with(target) {
         val cSdk = compileSdk; val mSdk = minSdk; val tSdk = targetSdk; val javaVer = javaVersion
         pluginManager.apply("com.android.application")
         pluginManager.apply("org.jetbrains.kotlin.plugin.compose")
-        pluginManager.apply("com.google.devtools.ksp")
+        pluginManager.apply("mintlab.inject.app")
         configure<ApplicationExtension> {
             compileSdk = cSdk
             defaultConfig {
@@ -45,28 +42,7 @@ class AndroidAppConventionPlugin : Plugin<Project> {
         }
         configureKotlinJvmTarget()
 
-        configure<ApplicationAndroidComponentsExtension> {
-            onVariants { variant ->
-                val generateTask = tasks.register<GenerateAppComponentTask>(
-                    "generate${variant.name.replaceFirstChar { it.uppercaseChar() }}AppComponent"
-                ) {
-                    runtimeClasspath.from(
-                        configurations.named("${variant.name}RuntimeClasspath")
-                    )
-                    outputDir.set(
-                        layout.buildDirectory.dir("generated/core-inject/${variant.name}/kotlin")
-                    )
-                }
-                variant.sources.kotlin?.addGeneratedSourceDirectory(
-                    generateTask,
-                    GenerateAppComponentTask::outputDir,
-                )
-            }
-        }
-
         dependencies {
-            "implementation"(project(":core-inject:runtime"))
-            "ksp"(libs.findLibrary("kotlin-inject-compiler").get())
             "implementation"(libs.findLibrary("androidx-core-ktx").get())
             "implementation"(libs.findLibrary("androidx-activity-compose").get())
             "implementation"(platform(libs.findLibrary("androidx-compose-bom").get()))

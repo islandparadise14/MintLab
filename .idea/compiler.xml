@@ -2,6 +2,9 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <bytecodeTargetLevel target="17">
+      <module name="core-inject-gradle-plugin" target="21" />
+      <module name="core-inject-gradle-plugin.main" target="21" />
+      <module name="core-inject-gradle-plugin.test" target="21" />
       <module name="MintLab.base.client.database.android" target="21" />
       <module name="MintLab.base.client.database.kmp" target="21" />
       <module name="MintLab.base.client.database.kmp.jvmMain" target="21" />
@@ -45,9 +48,19 @@
       <module name="MintLab.core-feature.kmp.jvmDev" target="21" />
       <module name="MintLab.core-feature.kmp.jvmMain" target="21" />
       <module name="MintLab.core-feature.kmp.jvmTest" target="21" />
+      <module name="MintLab.core-inject.annotations" target="21" />
+      <module name="MintLab.core-inject.annotations.jvmMain" target="21" />
+      <module name="MintLab.core-inject.annotations.jvmTest" target="21" />
+      <module name="MintLab.core-inject.compiler" target="21" />
+      <module name="MintLab.core-inject.compiler.main" target="21" />
+      <module name="MintLab.core-inject.compiler.test" target="21" />
       <module name="MintLab.core-inject.jvmDev" target="21" />
       <module name="MintLab.core-inject.jvmMain" target="21" />
       <module name="MintLab.core-inject.jvmTest" target="21" />
+      <module name="MintLab.core-inject.runtime" target="21" />
+      <module name="MintLab.core-inject.runtime.jvmDev" target="21" />
+      <module name="MintLab.core-inject.runtime.jvmMain" target="21" />
+      <module name="MintLab.core-inject.runtime.jvmTest" target="21" />
       <module name="MintLab.core-logger.api" target="21" />
       <module name="MintLab.core-logger.api.jvmMain" target="21" />
       <module name="MintLab.core-logger.api.jvmTest" target="21" />

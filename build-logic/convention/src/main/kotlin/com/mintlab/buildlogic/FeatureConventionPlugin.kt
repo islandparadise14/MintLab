@@ -3,7 +3,6 @@ package com.mintlab.buildlogic
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.configure
-import org.gradle.kotlin.dsl.dependencies
 import org.jetbrains.kotlin.gradle.dsl.KotlinMultiplatformExtension
 
 class FeatureConventionPlugin : Plugin<Project> {
@@ -12,11 +11,10 @@ class FeatureConventionPlugin : Plugin<Project> {
         pluginManager.apply("org.jetbrains.kotlin.multiplatform")
         pluginManager.apply("org.jetbrains.compose")
         pluginManager.apply("org.jetbrains.kotlin.plugin.compose")
-        pluginManager.apply("com.google.devtools.ksp")
+        pluginManager.apply("mintlab.inject")
         configure<KotlinMultiplatformExtension> {
             jvmToolchain(jdk)
             sourceSets.commonMain.dependencies {
-                implementation(project(":core-inject:runtime"))
                 implementation(project(":base:client:ui"))
                 implementation(project(":core-design-system"))
                 implementation(project(":foundation:resource"))
@@ -25,9 +23,6 @@ class FeatureConventionPlugin : Plugin<Project> {
                 implementation(libs.findLibrary("jb-lifecycle-viewmodel-compose").get())
                 implementation(libs.findLibrary("jb-lifecycle-runtime-compose").get())
             }
-        }
-        dependencies {
-            add("kspCommonMainMetadata", project(":core-inject:compiler"))
         }
     }
 }

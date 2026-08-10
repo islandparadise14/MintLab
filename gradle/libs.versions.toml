@@ -1,5 +1,6 @@
 [versions]
 compileSdk = "37"
+injectGradlePlugin = "1.0.0"
 minSdk = "26"
 jvmToolchain = "21"
 targetSdk = "37"
@@ -15,6 +16,7 @@ jbLifecycle = "2.11.0"
 activityCompose = "1.13.0"
 material3 = "1.9.0"
 navigationCompose = "2.9.8"
+navigation3 = "1.1.1"
 
 # Compose
 composeBom = "2026.06.01"
@@ -46,6 +48,8 @@ androidx-lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifec
 androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycleRuntimeKtx" }
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
 androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
+inject-gradle-plugin = { module = "com.mintlab.inject:inject-gradle-plugin", version.ref = "injectGradlePlugin" }
+navigation3-ui = { module = "org.jetbrains.androidx.navigation3:navigation3-ui", version.ref = "navigation3" }
 
 # JetBrains AndroidX Lifecycle (KMP)
 jb-lifecycle-viewmodel-compose = { group = "org.jetbrains.androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "jbLifecycle" }
@@ -67,7 +71,7 @@ androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "j
 androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
 
 # kotlin-inject
-kotlin-inject-runtime = { group = "me.tatarka.inject", name = "kotlin-inject-runtime", version.ref = "kotlinInject" }
+kotlin-inject-runtime = { group = "me.tatarka.inject", name = "kotlin-inject-runtime-kmp", version.ref = "kotlinInject" }
 kotlin-inject-compiler = { group = "me.tatarka.inject", name = "kotlin-inject-compiler-ksp", version.ref = "kotlinInject" }
 
 # Ktor Server

@@ -1,6 +1,6 @@
 pluginManagement {
     includeBuild("build-logic")
-    includeBuild("core-inject/gradle-plugin")
+    includeBuild("library-mintlab-inject/gradle-plugin")
     repositories {
         google {
             content {
@@ -40,9 +40,9 @@ include(":base:client:ui")
 include(":core-design-system")
 include(":core-permission")
 include(":core-player")
-include(":core-inject:annotations")
-include(":core-inject:runtime")
-include(":core-inject:compiler")
+include(":library-mintlab-inject:annotations")
+include(":library-mintlab-inject:runtime")
+include(":library-mintlab-inject:compiler")
 
 // ─── MintTalk — api-model ─────────────────────────────────────────────────────
 include(":product-mint-talk:api-model:auth")
@@ -51,6 +51,7 @@ include(":product-mint-talk:api-model:chat")
 
 // ─── MintTalk — server ────────────────────────────────────────────────────────
 include(":product-mint-talk:server:app-mint-talk")
+include(":product-mint-talk:server:server-core")
 
 include(":product-mint-talk:server:auth-controller")
 include(":product-mint-talk:server:auth-service:api")
@@ -109,5 +110,9 @@ include(":product-storybook:app-storybook-desktop")
 include(":product-storybook:app-storybook-ios")
 include(":product-storybook:app-storybook-web")
 include(":product-storybook:ui")
+include(":product-storybook:navigation:api")
+include(":product-storybook:navigation:impl")
 include(":product-storybook:feature-home:api")
 include(":product-storybook:feature-home:impl")
+include(":product-storybook:feature-detail:api")
+include(":product-storybook:feature-detail:impl")

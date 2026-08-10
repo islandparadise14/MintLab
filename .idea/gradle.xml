@@ -13,9 +13,9 @@
                   <project path="$PROJECT_DIR$/build-logic/convention" />
                 </projects>
               </build>
-              <build path="$PROJECT_DIR$/core-inject/gradle-plugin" name="core-inject-gradle-plugin">
+              <build path="$PROJECT_DIR$/library-mintlab-inject/gradle-plugin" name="inject-gradle-plugin">
                 <projects>
-                  <project path="$PROJECT_DIR$/core-inject/gradle-plugin" />
+                  <project path="$PROJECT_DIR$/library-mintlab-inject/gradle-plugin" />
                 </projects>
               </build>
             </builds>
@@ -34,16 +34,16 @@
             <option value="$PROJECT_DIR$/build-logic" />
             <option value="$PROJECT_DIR$/build-logic/convention" />
             <option value="$PROJECT_DIR$/core-design-system" />
-            <option value="$PROJECT_DIR$/core-inject" />
-            <option value="$PROJECT_DIR$/core-inject/annotations" />
-            <option value="$PROJECT_DIR$/core-inject/compiler" />
-            <option value="$PROJECT_DIR$/core-inject/gradle-plugin" />
-            <option value="$PROJECT_DIR$/core-inject/runtime" />
             <option value="$PROJECT_DIR$/core-permission" />
             <option value="$PROJECT_DIR$/core-player" />
             <option value="$PROJECT_DIR$/foundation" />
             <option value="$PROJECT_DIR$/foundation/resource" />
             <option value="$PROJECT_DIR$/foundation/util" />
+            <option value="$PROJECT_DIR$/library-mintlab-inject" />
+            <option value="$PROJECT_DIR$/library-mintlab-inject/annotations" />
+            <option value="$PROJECT_DIR$/library-mintlab-inject/compiler" />
+            <option value="$PROJECT_DIR$/library-mintlab-inject/gradle-plugin" />
+            <option value="$PROJECT_DIR$/library-mintlab-inject/runtime" />
             <option value="$PROJECT_DIR$/product-mint-talk" />
             <option value="$PROJECT_DIR$/product-mint-talk/api-model" />
             <option value="$PROJECT_DIR$/product-mint-talk/api-model/auth" />
@@ -94,6 +94,7 @@
             <option value="$PROJECT_DIR$/product-mint-talk/server/chat-service" />
             <option value="$PROJECT_DIR$/product-mint-talk/server/chat-service/api" />
             <option value="$PROJECT_DIR$/product-mint-talk/server/chat-service/impl" />
+            <option value="$PROJECT_DIR$/product-mint-talk/server/server-core" />
             <option value="$PROJECT_DIR$/product-mint-talk/server/user-controller" />
             <option value="$PROJECT_DIR$/product-mint-talk/server/user-infrastructure" />
             <option value="$PROJECT_DIR$/product-mint-talk/server/user-infrastructure/api" />
@@ -106,9 +107,15 @@
             <option value="$PROJECT_DIR$/product-storybook/app-storybook-desktop" />
             <option value="$PROJECT_DIR$/product-storybook/app-storybook-ios" />
             <option value="$PROJECT_DIR$/product-storybook/app-storybook-web" />
+            <option value="$PROJECT_DIR$/product-storybook/feature-detail" />
+            <option value="$PROJECT_DIR$/product-storybook/feature-detail/api" />
+            <option value="$PROJECT_DIR$/product-storybook/feature-detail/impl" />
             <option value="$PROJECT_DIR$/product-storybook/feature-home" />
             <option value="$PROJECT_DIR$/product-storybook/feature-home/api" />
             <option value="$PROJECT_DIR$/product-storybook/feature-home/impl" />
+            <option value="$PROJECT_DIR$/product-storybook/navigation" />
+            <option value="$PROJECT_DIR$/product-storybook/navigation/api" />
+            <option value="$PROJECT_DIR$/product-storybook/navigation/impl" />
             <option value="$PROJECT_DIR$/product-storybook/ui" />
           </set>
         </option>
