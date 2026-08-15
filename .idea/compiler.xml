@@ -285,10 +285,13 @@
       <module name="MintLab.product-mint-talk.client-feature.navigation.impl-kmp.jvmTest" target="21" />
       <module name="MintLab.product-mint-talk.client-ios" target="21" />
       <module name="MintLab.product-mint-talk.client-web" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-home-demo-android" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-mint-talk-android" target="21" />
       <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop" target="21" />
       <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop.jvmDev" target="21" />
       <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop.jvmMain" target="21" />
       <module name="MintLab.product-mint-talk.client.app-mint-talk-desktop.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.client.app-mint-talk-ios" target="21" />
       <module name="MintLab.product-mint-talk.client.app-mint-talk-web" target="21" />
       <module name="MintLab.product-mint-talk.client.build-config.impl-android" target="21" />
       <module name="MintLab.product-mint-talk.client.build-config.impl-kmp" target="21" />
@@ -347,9 +350,42 @@
       <module name="MintLab.product-mint-talk.client.ui.kmp.jvmDev" target="21" />
       <module name="MintLab.product-mint-talk.client.ui.kmp.jvmMain" target="21" />
       <module name="MintLab.product-mint-talk.client.ui.kmp.jvmTest" target="21" />
+      <module name="MintLab.product-mint-talk.server.app-mint-talk" target="21" />
+      <module name="MintLab.product-mint-talk.server.app-mint-talk.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.app-mint-talk.test" target="21" />
       <module name="MintLab.product-mint-talk.server.application" target="21" />
       <module name="MintLab.product-mint-talk.server.application.main" target="21" />
       <module name="MintLab.product-mint-talk.server.application.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-controller" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-controller.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-controller.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-infrastructure.api" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-infrastructure.api.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-infrastructure.api.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-infrastructure.impl" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-infrastructure.impl.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-infrastructure.impl.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-service.api" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-service.api.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-service.api.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-service.impl" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-service.impl.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.auth-service.impl.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-controller" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-controller.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-controller.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-infrastructure.api" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-infrastructure.api.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-infrastructure.api.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-infrastructure.impl" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-infrastructure.impl.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-infrastructure.impl.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-service.api" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-service.api.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-service.api.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-service.impl" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-service.impl.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.chat-service.impl.test" target="21" />
       <module name="MintLab.product-mint-talk.server.controller.api" target="21" />
       <module name="MintLab.product-mint-talk.server.controller.api.main" target="21" />
       <module name="MintLab.product-mint-talk.server.controller.api.test" target="21" />
@@ -362,12 +398,37 @@
       <module name="MintLab.product-mint-talk.server.repository.impl" target="21" />
       <module name="MintLab.product-mint-talk.server.repository.impl.main" target="21" />
       <module name="MintLab.product-mint-talk.server.repository.impl.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.server-core" target="21" />
+      <module name="MintLab.product-mint-talk.server.server-core.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.server-core.test" target="21" />
       <module name="MintLab.product-mint-talk.server.service.api" target="21" />
       <module name="MintLab.product-mint-talk.server.service.api.main" target="21" />
       <module name="MintLab.product-mint-talk.server.service.api.test" target="21" />
       <module name="MintLab.product-mint-talk.server.service.impl" target="21" />
       <module name="MintLab.product-mint-talk.server.service.impl.main" target="21" />
       <module name="MintLab.product-mint-talk.server.service.impl.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-controller" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-controller.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-controller.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-infrastructure.api" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-infrastructure.api.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-infrastructure.api.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-infrastructure.impl" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-infrastructure.impl.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-infrastructure.impl.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-service.api" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-service.api.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-service.api.test" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-service.impl" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-service.impl.main" target="21" />
+      <module name="MintLab.product-mint-talk.server.user-service.impl.test" target="21" />
+      <module name="MintLab.product-storybook.app-storybook-android" target="21" />
+      <module name="MintLab.product-storybook.app-storybook-desktop" target="21" />
+      <module name="MintLab.product-storybook.app-storybook-desktop.jvmDev" target="21" />
+      <module name="MintLab.product-storybook.app-storybook-desktop.jvmMain" target="21" />
+      <module name="MintLab.product-storybook.app-storybook-desktop.jvmTest" target="21" />
+      <module name="MintLab.product-storybook.app-storybook-ios" target="21" />
+      <module name="MintLab.product-storybook.app-storybook-web" target="21" />
       <module name="MintLab.product-storybook.client-android" target="21" />
       <module name="MintLab.product-storybook.client-core.design" target="21" />
       <module name="MintLab.product-storybook.client-core.design.jvmDev" target="21" />

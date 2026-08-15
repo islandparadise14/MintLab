@@ -1,1 +1,1 @@
-package com.mintlab.foundation.icon
+package com.mintlab.foundation.resource
